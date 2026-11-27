@@ -1,0 +1,4 @@
+#pragma once
+
+#define IDD_WORK1_DLG   1101
+#define IDC_GROUP_LIST  1102

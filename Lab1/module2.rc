@@ -1,0 +1,14 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "module2.rh"
+
+IDD_WORK2_DLG DIALOGEX 0, 0, 240, 115
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Робота 2 — Введення рядка тексту"
+FONT 9, "Segoe UI", 400, 0, 0x1
+BEGIN
+LTEXT           "Введіть рядок тексту:", -1, 14, 12, 160, 12
+EDITTEXT        IDC_TEXT_EDIT, 14, 28, 212, 16, ES_AUTOHSCROLL | WS_TABSTOP
+DEFPUSHBUTTON   "ОК", IDOK, 116, 78, 50, 18
+PUSHBUTTON      "Скасувати", IDCANCEL, 176, 78, 50, 18
+END

@@ -1,0 +1,14 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "module1.rh"
+
+IDD_WORK1_DLG DIALOGEX 0, 0, 220, 130
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Робота 1 — Вибір групи"
+FONT 9, "Segoe UI", 400, 0, 0x1
+BEGIN
+LTEXT           "Оберіть групу:", -1, 14, 12, 120, 12
+LISTBOX         IDC_GROUP_LIST, 14, 28, 192, 66, LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+DEFPUSHBUTTON   "ОК", IDOK, 96, 102, 50, 18
+PUSHBUTTON      "Скасувати", IDCANCEL, 156, 102, 50, 18
+END

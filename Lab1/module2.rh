@@ -1,0 +1,4 @@
+#pragma once
+
+#define IDD_WORK2_DLG   1201
+#define IDC_TEXT_EDIT   1202
